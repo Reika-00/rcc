@@ -12,7 +12,7 @@
 `rcc` is a tiny C compiler written in Rust for **x86-64 Linux**. It emits
 AT&T assembly and assembles/links through the system `cc`.
 
-## What it can do
+## What it can do 
 
 - integers, pointers, arrays, structs, unions, enums, typedefs;
 - functions, recursion, function pointers, variadic calls;
