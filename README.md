@@ -2,7 +2,7 @@
 
 > ## WARNING: THIS IS FULL VIBECODE
 >
-> The author **has no idea how this code works**. Seriously. They just pressed
+> The author **has no idea how this code works**. Seriously. She just pressed
 > "continue" a lot, and sometimes it even compiles.
 >
 > This project exists **FOR FUN ONLY / FOR THE LULZ**. Do not use it in
@@ -12,7 +12,7 @@
 `rcc` is a tiny C compiler written in Rust for **x86-64 Linux**. It emits
 AT&T assembly and assembles/links through the system `cc`.
 
-## What it can do 
+## What it can do
 
 - integers, pointers, arrays, structs, unions, enums, typedefs;
 - functions, recursion, function pointers, variadic calls;
