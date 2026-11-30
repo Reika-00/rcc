@@ -1,0 +1,11 @@
+[package]
+name = "rcc"
+version = "0.1.0"
+edition = "2021"
+license = "GPL-3.0-only"
+description = "A tiny full-vibecode C compiler for x86-64 Linux. For fun only."
+readme = "README.md"
+
+[profile.release]
+opt-level = 2
+lto = true

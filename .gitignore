@@ -1,0 +1,8 @@
+/target/
+/hello
+/hello_gcc
+*.o
+*.out
+*.s
+*.exe
+.DS_Store
